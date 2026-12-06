@@ -2,6 +2,8 @@
 #include <string>
 using namespace std;
 
+
+// This is a class. It holds objects and functions
 class Student {
     public: 
        string name;
@@ -21,6 +23,8 @@ class Student {
 };
 
 int main() {
+    // Here s1 is an object
+    // And the main function is about accessing the class
     Student s1;
 
     s1.name = "Sadat";
