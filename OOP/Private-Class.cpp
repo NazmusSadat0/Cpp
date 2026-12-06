@@ -7,10 +7,12 @@ class Student {
        int roll;
     
     public:
+       // Setter function
        void setRoll(int r) {
         roll = r;
        }
 
+       // Getter function
        int getRoll() {
         return roll;
        }
