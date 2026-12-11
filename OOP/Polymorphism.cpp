@@ -2,6 +2,7 @@
 using namespace std;
 
 // This is called function overloading
+// This is a type of compile-time polymorphism
 
 class Calculator {
 public:
