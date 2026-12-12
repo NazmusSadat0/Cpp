@@ -14,6 +14,6 @@ int main() {
         return abs(a) < abs(b);
     });
 
-    for(int x : arr) cout << x << " ";
+    for(int x : arr) cout << x << " "; // for each loop
     return 0;
 }
