@@ -2,6 +2,7 @@
 #include <string>
 using namespace std;
 
+// !!! Very easy code !!!
 
 // This is a class. It holds objects and functions
 class Student {
