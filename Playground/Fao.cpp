@@ -2,7 +2,13 @@
 #include <string>
 using namespace std;
 
-int main() {
-    cout << "Hello world";
-    return 0;
-}
+class Employee {
+    private:
+        string name;
+        int age;
+        double salary;
+    
+    public:
+
+};
+
