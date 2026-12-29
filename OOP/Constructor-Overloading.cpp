@@ -7,16 +7,19 @@ private:
     int width;   
 
 public:
+    // Default constructor
     Rectangle() {
         length = 1;
         width = 1;
     }
 
+    // Parameterized constructor (Single parameter)
     Rectanle(int x) {
         length = x;
         width = x;
     }
 
+    // Parameterized constructor (Multi parameters)
     Rectangle(int l, int w) {
         length = l;
         width = w;
