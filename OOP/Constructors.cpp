@@ -9,8 +9,14 @@ class Student {
        string name;
        int roll;
 
+    Student() {
+        // Default constructor
+        name = "not assigned";
+        roll = 0;
+    }
+ 
     Student(string n, int r) {
-        // It is a constructor
+        // Parameterized constructor
         name = n;
         roll = r;
     }
